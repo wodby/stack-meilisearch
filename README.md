@@ -11,6 +11,7 @@ composition for Meilisearch.
 
 - [Meilisearch stack on Wodby](https://wodby.com/stacks/meilisearch)
 - [Browse Wodby application stacks](https://wodby.com/stacks)
+- [Meilisearch stack guide](https://wodby.com/docs/2.0/stacks/catalog/meilisearch/)
 - [Wodby stack documentation](https://wodby.com/docs/2.0/stacks/)
 - [Stack manifest reference](https://wodby.com/docs/2.0/stacks/template/)
 
@@ -22,7 +23,7 @@ composition for Meilisearch.
 
 | Component / service | Default configuration |
 | --- | --- |
-| Meilisearch<br>`meilisearch` | required; enabled by default |
+| Meilisearch<br>`meilisearch` | required; enabled by default; volumes: `data` 10 GB |
 
 Enabled optional services are selected by default but can be excluded when an
 app is created. Disabled optional services are available but not selected by
